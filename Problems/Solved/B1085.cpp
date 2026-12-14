@@ -1,5 +1,4 @@
 // BAEKJOON 1085번, 직사각형에서 탈출
-
 #define FastIO ios_base::sync_with_stdio(false); cin.tie(NULL); cout.tie(NULL)
 #include <iostream>
 using namespace std;
